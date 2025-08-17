@@ -27,3 +27,4 @@ youtube_transcript_api
 unstructured
 youtube-transcript-api
 numexpr
+wikipedia
